@@ -1,5 +1,5 @@
 # Articulation Skill
-Version 0 | Created: 2026-12-05 | Updated: 2026-12-05 22:33 CST
+Version 1 | Created: 2026-12-05 | Updated: 2026-12-05 23:14 CST
 
 - [1. Introduction](#1-introduction)
 - [2. Key Takeaways](#2-key-takeaways)
@@ -41,12 +41,12 @@ Table 1. Core skills by ability
 <tr><td align="center" rowspan="3">Structure</td><td align="center">Conclusion First</td><td align="center">배경보다 결론을 먼저 말한다.</td><td align="center"><a href="#ref-5">[5]</a></td></tr>
 <tr><td align="center">Logical Structuring</td><td align="center">주장과 근거를 위아래로 묶는다.</td><td align="center"><a href="#ref-5">[5]</a></td></tr>
 <tr><td align="center">Spontaneous Speaking</td><td align="center">준비하지 못한 상황에서도 정한 구조로 답한다.</td><td align="center"><a href="#ref-6">[6]</a></td></tr>
-<tr><td align="center" rowspan="2">Conciseness</td><td align="center">Single Core Message</td><td align="center">한 번의 말에는 하나의 핵심 메시지만 담는다.</td><td align="center"><a href="#ref-7">[7]</a></td></tr>
+<tr><td align="center" rowspan="2">Conciseness</td><td align="center">Single Core Message</td><td align="center">한 번의 말에는 하나의 핵심 메시지만 담는다.</td><td align="center"><a href="#ref-1">[1]</a></td></tr>
 <tr><td align="center">Conciseness</td><td align="center">꼭 전해야 할 몇 가지만 남기고 전문 용어를 뺀다.</td><td align="center"><a href="#ref-2">[2]</a></td></tr>
-<tr><td align="center" rowspan="3">Delivery</td><td align="center">Vocal Variety</td><td align="center">목소리의 높낮이, 속도, 크기를 바꾼다.</td><td align="center"><a href="#ref-8">[8]</a></td></tr>
-<tr><td align="center">Strategic Pausing</td><td align="center">중요한 내용의 앞뒤에서 일부러 멈춘다.</td><td align="center"><a href="#ref-8">[8]</a></td></tr>
-<tr><td align="center">Filler Word Reduction</td><td align="center">"음", "어" 같은 습관적 추임새 대신 침묵한다.</td><td align="center"><a href="#ref-8">[8]</a></td></tr>
-<tr><td align="center" rowspan="3">Persuasion</td><td align="center">Curiosity Building</td><td align="center">듣는 사람이 모르는 빈 곳을 드러내 호기심을 일으킨다.</td><td align="center"><a href="#ref-7">[7]</a></td></tr>
+<tr><td align="center" rowspan="3">Delivery</td><td align="center">Vocal Variety</td><td align="center">목소리의 높낮이, 속도, 크기를 바꾼다.</td><td align="center"><a href="#ref-7">[7]</a></td></tr>
+<tr><td align="center">Strategic Pausing</td><td align="center">중요한 내용의 앞뒤에서 일부러 멈춘다.</td><td align="center"><a href="#ref-7">[7]</a></td></tr>
+<tr><td align="center">Filler Word Reduction</td><td align="center">"음", "어" 같은 습관적 추임새 대신 침묵한다.</td><td align="center"><a href="#ref-7">[7]</a></td></tr>
+<tr><td align="center" rowspan="3">Persuasion</td><td align="center">Curiosity Building</td><td align="center">듣는 사람이 모르는 빈 곳을 드러내 호기심을 일으킨다.</td><td align="center"><a href="#ref-1">[1]</a></td></tr>
 <tr><td align="center">Storytelling</td><td align="center">메시지를 사례와 이야기로 전한다.</td><td align="center"><a href="#ref-3">[3]</a></td></tr>
 <tr><td align="center">Credibility Building</td><td align="center">근거와 사실로 믿음을 얻는다.</td><td align="center"><a href="#ref-3">[3]</a></td></tr>
 </table>
@@ -59,10 +59,10 @@ Table 1. Core skills by ability
 - **Active Listening**: Julian Treasure 는 듣기를 Receive (받아들이기), Appreciate (반응하기), Summarize (요약하기), Ask (묻기) 의 네 단계 RASA 로 나누고, 묻기는 열린 질문으로 하라고 한다 [[4](#ref-4)].
 - **Conclusion First, Logical Structuring**: Barbara Minto 는 생각을 결론 하나를 꼭대기에 두고 그 아래에 근거를 묶는 pyramid 꼴로 배열하라고 한다 [[5](#ref-5)].
 - **Spontaneous Speaking**: Abrahams 는 준비 없이 말해야 할 때 불안을 다스리고 정한 구조로 답하는 여섯 단계 방법을 제시한다 [[6](#ref-6)].
-- **Single Core Message, Curiosity Building**: Anderson 은 강연 하나에 생각 하나만 골라 강연 전체를 꿰는 throughline 으로 삼고, 듣는 사람이 모르는 빈 곳을 드러내는 질문으로 호기심을 일으키라고 한다 [[7](#ref-7)].
-- **Vocal Variety, Strategic Pausing, Filler Word Reduction**: Treasure 는 register, timbre, prosody, pace, silence, pitch, volume 을 목소리의 도구로 들고, 침묵을 "음", "어" 로 채울 필요가 없으며 침묵이 강한 힘을 가진다고 말한다 [[8](#ref-8)].
+- **Single Core Message, Curiosity Building**: Anderson 은 강연 하나에 생각 하나만 골라 강연 전체를 꿰는 throughline 으로 삼고, 듣는 사람이 모르는 빈 곳을 드러내는 질문으로 호기심을 일으키라고 한다 [[1](#ref-1)].
+- **Vocal Variety, Strategic Pausing, Filler Word Reduction**: Treasure 는 음역 (register), 음색 (timbre), 억양 (prosody), 속도 (pace), 침묵 (silence), 높낮이 (pitch), 크기 (volume) 를 목소리의 도구로 들고, 침묵을 "음", "어" 로 채울 필요가 없으며 침묵이 강한 힘을 가진다고 말한다 [[7](#ref-7)].
 
-추임새에는 다른 의견도 있다. 언어학자 Valerie Fridland 는 Abrahams 의 podcast 에서 추임새가 말하는 사람이 아직 생각을 정리하고 있다는 신호이며 언어학적으로는 문제가 아니라고 한다 [[9](#ref-9)]. 그래서 이 글의 훈련은 추임새를 모두 없애는 것이 아니라, 습관적으로 되풀이하는 추임새를 침묵으로 바꾸는 것을 목표로 한다.
+추임새에는 다른 의견도 있다. 언어학자 Valerie Fridland 는 Abrahams 의 podcast 에서 추임새가 말하는 사람이 아직 생각을 정리하고 있다는 신호이며 언어학적으로는 문제가 아니라고 한다 [[8](#ref-8)]. 그래서 이 글의 훈련은 추임새를 모두 없애는 것이 아니라, 습관적으로 되풀이하는 추임새를 침묵으로 바꾸는 것을 목표로 한다.
 
 ### 3.1 Seven Principles
 
@@ -82,16 +82,16 @@ Table 2. Seven principles
 
 ## 4. Communication Frameworks
 
-말하기 구조 네 가지는 쓰는 상황이 다르다. 상황마다 고를 구조는 아래 Table 3 이다.
+말하기 구조 네 가지는 쓰는 상황이 다르다. 상황마다 고를 구조는 아래 Table 3 이며, Situation 열은 출처가 아니라 이 글이 정한 쓰임새이다. 자기소개의 쓰임새만 출처 [[2](#ref-2)] 에 있다.
 
 Table 3. Frameworks by situation
 
-| Framework                   | Order                                                      | Situation                           | Source          |
-| :-------------------------: | :--------------------------------------------------------: | :---------------------------------: | :-------------: |
-| Pyramid Principle with SCQA | Situation, Complication, Question, Answer                  | 경영진 보고, 기술 설명, 문서        | [[5](#ref-5)]   |
-| What, So What, Now What     | What, So What, Now What                                    | 회의, 질의응답, 업무 보고, 자기소개 | [[2](#ref-2)]   |
-| Problem, Solution, Benefit  | Problem, Solution, Benefit                                 | 제안, 제품 소개, 즉석 답변          | [[10](#ref-10)] |
-| SUCCESs                     | Simple, Unexpected, Concrete, Credible, Emotional, Stories | 기억에 남길 메시지                  | [[3](#ref-3)]   |
+| Framework                   | Order                                                      | Situation                           | Source        |
+| :-------------------------: | :--------------------------------------------------------: | :---------------------------------: | :-----------: |
+| Pyramid Principle with SCQA | Situation, Complication, Question, Answer                  | 경영진 보고, 기술 설명, 문서        | [[5](#ref-5)] |
+| What, So What, Now What     | What, So What, Now What                                    | 회의, 질의응답, 업무 보고, 자기소개 | [[2](#ref-2)] |
+| Problem, Solution, Benefit  | Problem, Solution, Benefit                                 | 제안, 제품 소개, 즉석 답변          | [[9](#ref-9)] |
+| SUCCESs                     | Simple, Unexpected, Concrete, Credible, Emotional, Stories | 기억에 남길 메시지                  | [[3](#ref-3)] |
 
 ### 4.1 Pyramid Principle and SCQA
 
@@ -112,7 +112,7 @@ What, So What, Now What 은 무엇인지, 왜 중요한지, 다음에 무엇을 
 
 ### 4.3 Problem, Solution, Benefit
 
-Problem, Solution, Benefit 은 문제를 먼저 말하고, 해결 방법을 말한 뒤, 그 방법을 따를 때 얻는 이익으로 끝내는 구조이다 [[10](#ref-10)]. Abrahams 는 이 구조를 즉석 말하기에 쓸 두 번째 구조로 소개한다.
+Problem, Solution, Benefit 은 문제를 먼저 말하고, 해결 방법을 말한 뒤, 그 방법을 따를 때 얻는 이익으로 끝내는 구조이다 [[9](#ref-9)]. Abrahams 는 이 구조를 즉석 말하기에 쓸 두 번째 구조로 소개한다.
 
 - **Problem**: 어떤 문제가 있는가.
 - **Solution**: 어떻게 해결하는가.
@@ -135,10 +135,10 @@ Table 4. SUCCESs
 
 ## 5. Self-introduction
 
-자기소개를 이름이 아니라 듣는 사람이 얻을 가치로 시작하라는 조언은 networking 과 영업의 elevator pitch 에 맞고, 모든 자기소개에 맞는 원칙은 아니다. 출처끼리 답이 갈린다.
+자기소개를 이름이 아니라 듣는 사람이 얻을 가치로 시작하라는 조언은 networking 과 영업의 짧은 자기소개 (elevator pitch) 에 맞고, 모든 자기소개에 맞는 원칙은 아니다. 출처끼리 답이 갈린다.
 
-- **가치 먼저**: Rhode Island 소기업 개발 센터 (Rhode Island Small Business Development Center) 는 elevator pitch 를 직함이나 이름이 아니라 누구를 돕는지로 시작하라고 한다. 직함은 듣는 사람이 기억할 것을 주지 않기 때문이다 [[11](#ref-11)].
-- **이름 먼저**: Grand Valley State University 의 Speech Lab 은 elevator pitch 를 이름과 전공 분야로 시작하라고 한다 [[12](#ref-12)].
+- **가치 먼저**: Rhode Island 소기업 개발 센터 (Rhode Island Small Business Development Center) 는 elevator pitch 를 직함이나 이름이 아니라 누구를 돕는지로 시작하라고 한다. 직함은 듣는 사람이 기억할 것을 주지 않기 때문이다 [[10](#ref-10)].
+- **이름 먼저**: Grand Valley State University 의 Speech Lab 은 elevator pitch 를 이름과 전공 분야로 시작하라고 한다 [[11](#ref-11)].
 
 이 글은 두 조언을 상황으로 나눈다. 상대가 처음 만나 나를 기억할 이유가 필요한 networking 과 영업에서는 가치를 먼저 말하고, 이름을 먼저 밝히는 것이 관례인 면접과 학회 같은 공식 행사에서는 이름을 먼저 말한다. 어느 쪽이든 이름 다음 문장은 What, So What, Now What 으로 이어 갈 수 있다 [[2](#ref-2)].
 
@@ -166,25 +166,23 @@ Table 5. Daily training
 <a id="ref-2"></a>
 [2] Abrahams, M. (2017). [One Communication Tool You Should Add to Your Toolkit](https://www.gsb.stanford.edu/insights/one-communication-tool-you-should-add-your-toolkit). *Insights by Stanford Business*, Stanford Graduate School of Business, January 4, 2017.<br>
 <a id="ref-3"></a>
-[3] Heath, C., & Heath, D. (2007). [*Made to Stick: Why Some Ideas Survive and Others Die*](https://www.penguinrandomhouse.com/books/77687/made-to-stick-by-chip-heath-and-dan-heath/). Random House. ISBN 978-1-4000-6428-1.<br>
+[3] Heath, C., & Heath, D. (2007). [*Made to Stick: Why Some Ideas Survive and Others Die*](https://www.penguinrandomhouse.com/books/77687/made-to-stick-by-chip-heath-and-dan-heath/) (1st ed.). Random House. ISBN 978-1-4000-6428-1.<br>
 <a id="ref-4"></a>
 [4] Abrahams, M., & Treasure, J. (2023). [Communication Means Paying Attention: The Four Pillars of Active Listening](https://www.gsb.stanford.edu/insights/communication-means-paying-attention-four-pillars-active-listening). *Think Fast, Talk Smart* podcast, Stanford Graduate School of Business, November 7, 2023.<br>
 <a id="ref-5"></a>
 [5] Minto, B. (2026). [*The Pyramid Principle*](https://www.pearson.com/en-gb/subject-catalog/p/the-pyramid-principle/P200000015259/9781292763255) (3rd ed.). FT Publishing International. ISBN 978-1-292-76325-5.<br>
 <a id="ref-6"></a>
-[6] Abrahams, M. (2023). [*Think Faster, Talk Smarter: How to Speak Successfully When You're Put on the Spot*](https://www.simonandschuster.com/books/Think-Faster-Talk-Smarter/Matt-Abrahams/9781668010303). Simon Element. ISBN 978-1-6680-1030-3.<br>
+[6] Abrahams, M. (2023). [*Think Faster, Talk Smarter: How to Speak Successfully When You're Put on the Spot*](https://www.simonandschuster.com/books/Think-Faster-Talk-Smarter/Matt-Abrahams/9781668010303) (1st ed.). Simon Element. ISBN 978-1-6680-1030-3.<br>
 <a id="ref-7"></a>
-[7] Anderson, C. (2016). [*TED Talks: The Official TED Guide to Public Speaking*](https://www.ted.com/read/ted-talks-the-official-ted-guide-to-public-speaking). Houghton Mifflin Harcourt. ISBN 978-0-544-63449-7.<br>
+[7] Treasure, J. (2013). [How to speak so that people want to listen](https://www.ted.com/talks/julian_treasure_how_to_speak_so_that_people_want_to_listen). TEDGlobal 2013. TED Conferences.<br>
 <a id="ref-8"></a>
-[8] Treasure, J. (2013). [How to speak so that people want to listen](https://www.ted.com/talks/julian_treasure_how_to_speak_so_that_people_want_to_listen). TEDGlobal 2013. TED Conferences.<br>
+[8] Abrahams, M., & Fridland, V. (2023). [Um, Like, So: How Filler Words Can Create More Connected, Effective Communication](https://www.gsb.stanford.edu/insights/um-so-how-filler-words-can-be-effective-communication). *Think Fast, Talk Smart* podcast, episode 91, Stanford Graduate School of Business, May 23, 2023.<br>
 <a id="ref-9"></a>
-[9] Abrahams, M., & Fridland, V. (2023). [Um, Like, So: How Filler Words Can Create More Connected, Effective Communication](https://www.gsb.stanford.edu/insights/um-so-how-filler-words-can-be-effective-communication). *Think Fast, Talk Smart* podcast, episode 91, Stanford Graduate School of Business, May 23, 2023.<br>
+[9] Abrahams, M. (2017). [Be Better at Spontaneous Speaking](https://www.gsb.stanford.edu/insights/be-better-spontaneous-speaking). *Insights by Stanford Business*, Stanford Graduate School of Business, October 26, 2017.<br>
 <a id="ref-10"></a>
-[10] Abrahams, M. (2017). [Be Better at Spontaneous Speaking](https://www.gsb.stanford.edu/insights/be-better-spontaneous-speaking). *Insights by Stanford Business*, Stanford Graduate School of Business, October 26, 2017.<br>
+[10] Rhode Island Small Business Development Center. [How to Develop an Elevator Pitch That Starts Better Business Conversations](https://web.uri.edu/risbdc/how-to-develop-an-elevator-pitch-that-starts-better-business-conversations/). University of Rhode Island.<br>
 <a id="ref-11"></a>
-[11] Rhode Island Small Business Development Center. [How to Develop an Elevator Pitch That Starts Better Business Conversations](https://web.uri.edu/risbdc/how-to-develop-an-elevator-pitch-that-starts-better-business-conversations/). University of Rhode Island.<br>
-<a id="ref-12"></a>
-[12] Grand Valley State University Speech Lab. [Elevator Pitches](https://www.gvsu.edu/speechlab/elevator-pitches-93.htm). Grand Valley State University.
+[11] Grand Valley State University Speech Lab. [Elevator Pitches](https://www.gvsu.edu/speechlab/elevator-pitches-93.htm). Grand Valley State University.
 
 ---
 
