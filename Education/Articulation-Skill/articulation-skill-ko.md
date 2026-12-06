@@ -1,5 +1,5 @@
 # Articulation Skill
-Version 2 | Created: 2026-12-05 | Updated: 2026-12-06 00:07 CST
+Version 3 | Created: 2026-12-05 | Updated: 2026-12-06 00:17 CST
 
 - [1. Introduction](#1-introduction)
 - [2. Key Takeaways](#2-key-takeaways)
@@ -14,6 +14,7 @@ Version 2 | Created: 2026-12-05 | Updated: 2026-12-06 00:07 CST
 - [6. Practice](#6-practice)
 - [Appendix A. Terminology](#appendix-a-terminology)
 - [Appendix B. Interview Methods](#appendix-b-interview-methods)
+- [Appendix C. Business Meeting Greetings](#appendix-c-business-meeting-greetings)
 
 ## 1. Introduction
 
@@ -141,7 +142,7 @@ Table 4. SUCCESs
 - **가치 먼저**: Rhode Island 소기업 개발 센터 (Rhode Island Small Business Development Center) 는 elevator pitch 를 직함이나 이름이 아니라 누구를 돕는지로 시작하라고 한다. 직함은 듣는 사람이 기억할 것을 주지 않기 때문이다 [[10](#ref-10)].
 - **이름 먼저**: Grand Valley State University 의 Speech Lab 은 elevator pitch 를 이름과 전공 분야로 시작하라고 한다 [[11](#ref-11)].
 
-이 글은 두 조언을 상황으로 나눈다. 상대가 처음 만나 나를 기억할 이유가 필요한 networking 과 영업에서는 가치를 먼저 말하고, 이름을 먼저 밝히는 것이 관례인 면접과 학회 같은 공식 행사에서는 이름을 먼저 말한다. 어느 쪽이든 이름 다음 문장은 What, So What, Now What 으로 이어 갈 수 있다 [[2](#ref-2)].
+이 글은 두 조언을 상황으로 나눈다. 상대가 처음 만나 나를 기억할 이유가 필요한 networking 과 영업에서는 가치를 먼저 말하고, 이름을 먼저 밝히는 것이 관례인 면접과 학회 같은 공식 행사에서는 이름을 먼저 말한다. 어느 쪽이든 이름 다음 문장은 What, So What, Now What 으로 이어 갈 수 있다 [[2](#ref-2)]. 면접의 자기소개는 [Appendix B](#appendix-b-interview-methods) 에, 업무 회의의 첫 인사는 [Appendix C](#appendix-c-business-meeting-greetings) 에 있다.
 
 ## 6. Practice
 
@@ -195,7 +196,11 @@ Table 5. Daily training
 <a id="ref-15"></a>
 [15] Abrahams, M. (2023). [How to "Think Faster and Talk Smarter": a Masterclass with Matt Abrahams](https://www.gsb.stanford.edu/insights/how-think-faster-talk-smarter-masterclass-matt-abrahams). *Insights by Stanford Business*, Stanford Graduate School of Business, September 19, 2023.<br>
 <a id="ref-16"></a>
-[16] Abrahams, M., & Seaman, A. (2024). [Get Hired: How the Right Communication Can Advance Your Career](https://www.gsb.stanford.edu/insights/get-hired-how-right-communication-can-advance-your-career). *Think Fast, Talk Smart* podcast, Stanford Graduate School of Business, July 16, 2024.
+[16] Abrahams, M., & Seaman, A. (2024). [Get Hired: How the Right Communication Can Advance Your Career](https://www.gsb.stanford.edu/insights/get-hired-how-right-communication-can-advance-your-career). *Think Fast, Talk Smart* podcast, Stanford Graduate School of Business, July 16, 2024.<br>
+<a id="ref-17"></a>
+[17] Abrahams, M. (2024). [An Introduction to Masterful Introductions](https://www.toastmasters.org/magazine/magazine-issues/2024/aug/masterful-introductions). *Toastmaster*, Toastmasters International, August 2024.<br>
+<a id="ref-18"></a>
+[18] Wojnicki, A. [Nail Your Self-Introduction With These 3 Tips](https://www.inc.com/andrea-wojnicki/nail-your-self-introduction-with-these-3-tips.html). *Inc.*
 
 ---
 
@@ -214,19 +219,46 @@ Table 5. Daily training
 
 ## Appendix B. Interview Methods
 
-면접에서 쓸 방법을 질문 종류마다 모으면 아래이다. 방법마다 그것을 제시한 출처를 달았다.
+면접 질문은 본문의 말하기 구조와 기법으로 답한다. 질문마다 쓰는 본문의 구조와 Table 1 의 기법은 아래 Table 6 이다.
 
-- **자기소개 ("Tell me about yourself")**: Joel Schwartzberg 는 이력을 처음부터 읊지 말라고 한다. 면접관은 이미 이력서로 경력을 알기 때문이다 [[12](#ref-12)].
-    - 채용 공고에서 "required", "must have", "highly desired" 같은 낱말이 붙은 요구 사항을 찾고, 회사 소개 page 에서 문화와 핵심 가치를 읽는다.
-    - "저는 … 한 사람입니다 (I'm someone who…)" 한 문장으로 그 요구에 맞는 자신을 말하고, 그 문장을 뒷받침하는 경력 이야기 하나를 붙인다.
-    - 답을 소리 내어 연습한다.
-- **경험 질문 ("Tell me about a time when…")**: STAR 로 답한다. STAR 는 1974 년 Development Dimensions International (DDI) 이 면접관이 지원자에게서 빠짐없이 정보를 얻도록 만든 구조이다 [[13](#ref-13)].
-    - Situation 또는 Task (어떤 상황이나 과제였는가), Action (내가 무엇을 했는가), Result (무엇을 이루었고 왜 효과가 있었는가) 를 예시마다 모두 담는다.
-    - 예시 하나는 2 분에서 3 분으로 말하고, 팀이 한 일이나 "했을 것" 이 아니라 내가 실제로 한 일을 말한다.
-    - 답을 낱말 그대로 외우지 않고 소리 내어 연습한다.
-- **경험 질문의 예시 준비**: Amazon 은 STAR 로 답하되, 성공한 예와 실패한 예를 함께 준비하고 거기서 배운 것을 말하며, 가능하면 숫자와 지표를 넣으라고 한다 [[14](#ref-14)].
-- **예상하지 못한 질문**: Matt Abrahams 는 AI 도구에 "이 회사, 이 직무의 면접 질문" 을 물어 예상 질문을 뽑고, 답을 외우지 않고 연습하라고 한다. 자기 이야기는 Problem, Solution, Benefit 같은 구조로 미리 연습해 두라고 한다 [[15](#ref-15)].
-- **첫인상**: Abrahams 는 면접관이 Zoom 에 접속하거나 방에 들어오기 전부터 지원자에 대한 인상을 만든다고 한다 [[16](#ref-16)].
-- **마지막 질문 ("질문 있습니까?")**: 두 가지 질문이 소개된다 [[16](#ref-16)].
+Table 6. Interview questions and the body
+
+| Question           | Structure in body                          | Skills in Table 1                             |
+| :----------------: | :----------------------------------------: | :-------------------------------------------: |
+| 자기소개           | 꼭지 5 와 꼭지 4.2 What, So What, Now What | Audience-first Communication, Relevance First |
+| 경험 질문          | 꼭지 4.3 Problem, Solution, Benefit        | Concrete Expression, Credibility Building     |
+| 예상하지 못한 질문 | 꼭지 4.3 Problem, Solution, Benefit        | Spontaneous Speaking                          |
+| 마지막 질문        | 꼭지 3 의 Active Listening                 | Active Listening                              |
+
+Table 6 의 대응은 이 글이 정한 것이며, 질문마다의 방법은 아래 출처에 있다.
+
+- **자기소개 ("Tell me about yourself")**: 면접은 꼭지 5 의 공식 행사이므로 이름으로 시작하고, 다음 문장부터 면접관이 알아야 할 것을 말한다.
+    - Joel Schwartzberg 는 면접관이 이미 이력서로 경력을 알므로 이력을 읊지 말고, 그 직무가 요구하는 것에 맞춘 자신을 말하라고 한다 [[12](#ref-12)]. 이것이 Table 1 의 Audience-first Communication 이다.
+    - 채용 공고에서 "required", "must have", "highly desired" 가 붙은 요구 사항을 찾고, 회사 소개 page 에서 문화와 핵심 가치를 읽는다 [[12](#ref-12)].
+    - "저는 … 한 사람입니다 (I'm someone who…)" 한 문장 (What) 과 그 문장이 직무의 요구에 맞는 까닭을 보여 주는 경력 이야기 하나 (So What) 로 답하고, 소리 내어 연습한다 [[12](#ref-12)].
+- **경험 질문 ("Tell me about a time when…")**: STAR 로 답한다. STAR 는 1974 년 Development Dimensions International (DDI) 이 만든 구조로, 상황 또는 과제 (Situation, Task), 내가 한 일 (Action), 이룬 것과 효과가 있었던 까닭 (Result) 을 예시마다 모두 담는다 [[13](#ref-13)].
+    - STAR 의 차례는 꼭지 4.3 의 Problem, Solution, Benefit 과 같다. Situation 과 Task 가 Problem, Action 이 Solution, Result 가 Benefit 에 해당한다. 이 대응은 이 글이 정한 것이다.
+    - DDI 는 예시 하나를 2 분에서 3 분으로 말하고, 팀이 한 일이나 "했을 것" 이 아니라 내가 실제로 한 일을 말하라고 한다 [[13](#ref-13)]. 이것이 Table 1 의 Conciseness 이다.
+    - Amazon 은 성공한 예와 실패한 예를 함께 준비하고, 배운 것을 말하며, 가능하면 숫자와 지표를 넣으라고 한다 [[14](#ref-14)]. 숫자는 Table 1 의 Concrete Expression 과 Credibility Building 이다.
+- **예상하지 못한 질문**: Table 1 의 Spontaneous Speaking 으로 답한다.
+    - Matt Abrahams 는 AI 도구에 "이 회사, 이 직무의 면접 질문" 을 물어 예상 질문을 뽑고, 답을 외우지 않고 연습하며, 자기 이야기는 Problem, Solution, Benefit 같은 구조로 미리 연습하라고 한다 [[15](#ref-15)].
+    - 이 연습은 Table 5 의 Structured Q&A 와 Impromptu Speaking 이다.
+- **마지막 질문 ("질문 있습니까?")**: Table 1 의 Active Listening 에서 RASA 의 마지막 단계는 열린 질문으로 묻기 (Ask) 이다 [[4](#ref-4)]. 면접 끝에 물을 열린 질문 두 가지가 소개된다 [[16](#ref-16)].
     - Abrahams: "제 입장이라면 꼭 물었으면 하는 것 하나는 무엇입니까?"
     - Andrew Seaman: "제가 말씀드린 것을 보시고, 이 일자리를 얻는 데 걸림돌이 될 만한 것은 무엇입니까?" Seaman 은 이 질문을 면접이 잘 풀린다고 느낄 때 쓴다고 한다.
+
+## Appendix C. Business Meeting Greetings
+
+업무 회의의 첫 인사는 꼭지 5 의 공식 행사에 해당하므로 이름으로 시작하고, 이어지는 말은 꼭지 4.2 의 What, So What, Now What 이나 아래의 Present, Past, Future 로 짠다.
+
+- **What, So What, Now What**: Matt Abrahams 는 꼭지 4.2 의 구조를 첫 인사에 그대로 쓴다 [[17](#ref-17)].
+    - What: 이름과 맡은 역할을 말한다.
+    - So What: 내가 관심을 두거나 열의를 가진 것을 말한다.
+    - Now What: 상대를 대화로 초대하는 질문을 던진다. Abrahams 의 예는 상대에게 무엇 때문에 이 행사에 왔는지를 묻는 것이다.
+    - 꼭지 4.2 의 Now What 은 다음 행동을 말하지만, 첫 인사의 Now What 은 상대의 말을 듣는 질문이다. 그래서 첫 인사는 Table 1 의 Active Listening 으로 이어진다.
+    - Abrahams 는 다른 나라 사람들과 만날 때는 그 문화의 관례에 맞춰 인사를 바꾸라고 한다 [[17](#ref-17)].
+- **Present, Past, Future**: Andrea Wojnicki 는 첫 인사를 현재, 과거, 미래의 차례로 하라고 하며, 이 차례는 연대순이 아니라고 한다 [[18](#ref-18)].
+    - Present: 이름과 지금 하는 일을 말한다. 듣는 사람이 지금 알아야 할 것을 먼저 말하는 Table 1 의 Audience-first Communication 과 Conclusion First 이다.
+    - Past: 지금 하는 일과 관련된 경력 몇 가지로 신뢰를 얻는다. Table 1 의 Credibility Building 이다.
+    - Future: 앞으로 할 일에 대한 기대를 말한다. 꼭지 4.2 의 Now What 에 해당한다.
+- **준비**: 두 구조 모두 Table 5 의 Audience Adaptation 처럼 회의 참석자에 맞춰 So What 과 Past 의 내용을 바꾸어 연습한다. 이 연습법은 이 글이 정한 것이다.
