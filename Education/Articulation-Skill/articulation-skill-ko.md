@@ -1,5 +1,5 @@
 # Articulation Skill
-Version 6 | Created: 2026-12-05 | Updated: 2026-12-06 00:46 CST
+Version 7 | Created: 2026-12-05 | Updated: 2026-12-06 00:47 CST
 
 - [1. Introduction](#1-introduction)
 - [2. Key Takeaways](#2-key-takeaways)
@@ -16,7 +16,7 @@ Version 6 | Created: 2026-12-05 | Updated: 2026-12-06 00:46 CST
 - [Appendix B. Interview Methods](#appendix-b-interview-methods)
 - [Appendix C. First Greetings](#appendix-c-first-greetings)
     - [C.1 Business Meeting Greetings](#c1-business-meeting-greetings)
-    - [C.2 Casual Greetings](#c2-casual-greetings)
+    - [C.2 Small Talk Greetings](#c2-small-talk-greetings)
 
 ## 1. Introduction
 
@@ -282,7 +282,7 @@ Table 6 의 대응은 이 글이 정한 것이며, 질문마다의 방법은 아
     - 예시에 든 Table 2 의 원칙: Value First 는 Present 의 "sends you" 와 Future 의 "give you", Be Specific 은 "15 percent" 와 "first day of the quarter", Speak with Purpose 는 Past 의 경력으로 얻는 신뢰이다.
 - **준비**: 두 구조 모두 Table 5 의 Audience Adaptation 처럼 회의 참석자에 맞춰 So What 과 Past 의 내용을 바꾸어 연습한다. 이 연습법은 이 글이 정한 것이다.
 
-### C.2 Casual Greetings
+### C.2 Small Talk Greetings
 
 Networking 행사, 회식, 행사장 복도에서 처음 만난 사람과 나누는 가벼운 대화 (small talk) 의 첫 인사는 꼭지 5 의 networking 에 해당하므로 가치를 먼저 말한다. 아래 순서와 Table 2 의 원칙에 대응시킨 것은 이 글이 정한 것이며, 예시 항목의 대화는 이 글이 지은 것이다.
 
