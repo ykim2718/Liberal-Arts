@@ -1,5 +1,5 @@
 # Articulation Skill
-Version 1 | Created: 2026-12-05 | Updated: 2026-12-05 23:14 CST
+Version 2 | Created: 2026-12-05 | Updated: 2026-12-06 00:07 CST
 
 - [1. Introduction](#1-introduction)
 - [2. Key Takeaways](#2-key-takeaways)
@@ -13,6 +13,7 @@ Version 1 | Created: 2026-12-05 | Updated: 2026-12-05 23:14 CST
 - [5. Self-introduction](#5-self-introduction)
 - [6. Practice](#6-practice)
 - [Appendix A. Terminology](#appendix-a-terminology)
+- [Appendix B. Interview Methods](#appendix-b-interview-methods)
 
 ## 1. Introduction
 
@@ -159,6 +160,8 @@ Table 5. Daily training
 | Pause Practice            | 추임새가 나올 때 1 초 동안 멈춘다.                               | 녹음할 때마다  | Filler Word Reduction        |
 | Structured Q&A            | 예상 질문 다섯 개를 만들고 Table 3 의 구조 하나로 답한다.        | 발표 전마다    | Logical Structuring          |
 
+이 훈련을 면접 질문에 맞춘 방법은 [Appendix B](#appendix-b-interview-methods) 에 있다.
+
 ## References
 
 <a id="ref-1"></a>
@@ -182,7 +185,17 @@ Table 5. Daily training
 <a id="ref-10"></a>
 [10] Rhode Island Small Business Development Center. [How to Develop an Elevator Pitch That Starts Better Business Conversations](https://web.uri.edu/risbdc/how-to-develop-an-elevator-pitch-that-starts-better-business-conversations/). University of Rhode Island.<br>
 <a id="ref-11"></a>
-[11] Grand Valley State University Speech Lab. [Elevator Pitches](https://www.gvsu.edu/speechlab/elevator-pitches-93.htm). Grand Valley State University.
+[11] Grand Valley State University Speech Lab. [Elevator Pitches](https://www.gvsu.edu/speechlab/elevator-pitches-93.htm). Grand Valley State University.<br>
+<a id="ref-12"></a>
+[12] Schwartzberg, J. (2019). [How to Respond to "So, Tell Me About Yourself" in a Job Interview](https://hbr.org/2019/08/how-to-respond-to-so-tell-me-about-yourself-in-a-job-interview). *Harvard Business Review*, August 2019.<br>
+<a id="ref-13"></a>
+[13] Development Dimensions International. [STAR Method](https://www.ddi.com/solutions/behavioral-interviewing/star-method). DDI.<br>
+<a id="ref-14"></a>
+[14] Amazon. [Legal Roles Interview Prep](https://amazon.jobs/content/en/how-we-hire/legal-roles-interview-prep). Amazon Jobs.<br>
+<a id="ref-15"></a>
+[15] Abrahams, M. (2023). [How to "Think Faster and Talk Smarter": a Masterclass with Matt Abrahams](https://www.gsb.stanford.edu/insights/how-think-faster-talk-smarter-masterclass-matt-abrahams). *Insights by Stanford Business*, Stanford Graduate School of Business, September 19, 2023.<br>
+<a id="ref-16"></a>
+[16] Abrahams, M., & Seaman, A. (2024). [Get Hired: How the Right Communication Can Advance Your Career](https://www.gsb.stanford.edu/insights/get-hired-how-right-communication-can-advance-your-career). *Think Fast, Talk Smart* podcast, Stanford Graduate School of Business, July 16, 2024.
 
 ---
 
@@ -195,5 +208,25 @@ Table 5. Daily training
 - **prosody**: 말의 높낮이와 리듬으로 뜻을 싣는 억양.
 - **register**: 목소리를 내는 음역.
 - **SCQA**: Situation, Complication, Question, Answer 의 머리글자. Pyramid Principle 의 도입부 순서.
+- **STAR**: Situation (또는 Task), Action, Result 의 머리글자. 경험 질문에 답하는 구조.
 - **throughline**: 강연 전체를 처음부터 끝까지 꿰는 하나의 핵심 생각.
 - **timbre**: 목소리가 듣는 사람에게 주는 느낌, 곧 음색.
+
+## Appendix B. Interview Methods
+
+면접에서 쓸 방법을 질문 종류마다 모으면 아래이다. 방법마다 그것을 제시한 출처를 달았다.
+
+- **자기소개 ("Tell me about yourself")**: Joel Schwartzberg 는 이력을 처음부터 읊지 말라고 한다. 면접관은 이미 이력서로 경력을 알기 때문이다 [[12](#ref-12)].
+    - 채용 공고에서 "required", "must have", "highly desired" 같은 낱말이 붙은 요구 사항을 찾고, 회사 소개 page 에서 문화와 핵심 가치를 읽는다.
+    - "저는 … 한 사람입니다 (I'm someone who…)" 한 문장으로 그 요구에 맞는 자신을 말하고, 그 문장을 뒷받침하는 경력 이야기 하나를 붙인다.
+    - 답을 소리 내어 연습한다.
+- **경험 질문 ("Tell me about a time when…")**: STAR 로 답한다. STAR 는 1974 년 Development Dimensions International (DDI) 이 면접관이 지원자에게서 빠짐없이 정보를 얻도록 만든 구조이다 [[13](#ref-13)].
+    - Situation 또는 Task (어떤 상황이나 과제였는가), Action (내가 무엇을 했는가), Result (무엇을 이루었고 왜 효과가 있었는가) 를 예시마다 모두 담는다.
+    - 예시 하나는 2 분에서 3 분으로 말하고, 팀이 한 일이나 "했을 것" 이 아니라 내가 실제로 한 일을 말한다.
+    - 답을 낱말 그대로 외우지 않고 소리 내어 연습한다.
+- **경험 질문의 예시 준비**: Amazon 은 STAR 로 답하되, 성공한 예와 실패한 예를 함께 준비하고 거기서 배운 것을 말하며, 가능하면 숫자와 지표를 넣으라고 한다 [[14](#ref-14)].
+- **예상하지 못한 질문**: Matt Abrahams 는 AI 도구에 "이 회사, 이 직무의 면접 질문" 을 물어 예상 질문을 뽑고, 답을 외우지 않고 연습하라고 한다. 자기 이야기는 Problem, Solution, Benefit 같은 구조로 미리 연습해 두라고 한다 [[15](#ref-15)].
+- **첫인상**: Abrahams 는 면접관이 Zoom 에 접속하거나 방에 들어오기 전부터 지원자에 대한 인상을 만든다고 한다 [[16](#ref-16)].
+- **마지막 질문 ("질문 있습니까?")**: 두 가지 질문이 소개된다 [[16](#ref-16)].
+    - Abrahams: "제 입장이라면 꼭 물었으면 하는 것 하나는 무엇입니까?"
+    - Andrew Seaman: "제가 말씀드린 것을 보시고, 이 일자리를 얻는 데 걸림돌이 될 만한 것은 무엇입니까?" Seaman 은 이 질문을 면접이 잘 풀린다고 느낄 때 쓴다고 한다.
