@@ -1,5 +1,5 @@
 # Articulation Skill
-Version 3 | Created: 2026-12-05 | Updated: 2026-12-06 00:17 CST
+Version 4 | Created: 2026-12-05 | Updated: 2026-12-06 00:20 CST
 
 - [1. Introduction](#1-introduction)
 - [2. Key Takeaways](#2-key-takeaways)
@@ -200,7 +200,9 @@ Table 5. Daily training
 <a id="ref-17"></a>
 [17] Abrahams, M. (2024). [An Introduction to Masterful Introductions](https://www.toastmasters.org/magazine/magazine-issues/2024/aug/masterful-introductions). *Toastmaster*, Toastmasters International, August 2024.<br>
 <a id="ref-18"></a>
-[18] Wojnicki, A. [Nail Your Self-Introduction With These 3 Tips](https://www.inc.com/andrea-wojnicki/nail-your-self-introduction-with-these-3-tips.html). *Inc.*
+[18] Wojnicki, A. [Nail Your Self-Introduction With These 3 Tips](https://www.inc.com/andrea-wojnicki/nail-your-self-introduction-with-these-3-tips.html). *Inc.*<br>
+<a id="ref-19"></a>
+[19] Wojnicki, A. [Do You Dread the Self-Introduction?](https://www.talkabouttalk.com/do-you-dread-the-self-introduction/). Talk About Talk.
 
 ---
 
@@ -230,35 +232,40 @@ Table 6. Interview questions and the body
 | 예상하지 못한 질문 | 꼭지 4.3 Problem, Solution, Benefit        | Spontaneous Speaking                          |
 | 마지막 질문        | 꼭지 3 의 Active Listening                 | Active Listening                              |
 
-Table 6 의 대응은 이 글이 정한 것이며, 질문마다의 방법은 아래 출처에 있다.
+Table 6 의 대응은 이 글이 정한 것이며, 질문마다의 방법은 아래 출처에 있다. 예시 가운데 출처의 문장을 그대로 옮긴 것은 출처를 달았고, 나머지는 이 글이 지은 예시이다.
 
 - **자기소개 ("Tell me about yourself")**: 면접은 꼭지 5 의 공식 행사이므로 이름으로 시작하고, 다음 문장부터 면접관이 알아야 할 것을 말한다.
     - Joel Schwartzberg 는 면접관이 이미 이력서로 경력을 알므로 이력을 읊지 말고, 그 직무가 요구하는 것에 맞춘 자신을 말하라고 한다 [[12](#ref-12)]. 이것이 Table 1 의 Audience-first Communication 이다.
     - 채용 공고에서 "required", "must have", "highly desired" 가 붙은 요구 사항을 찾고, 회사 소개 page 에서 문화와 핵심 가치를 읽는다 [[12](#ref-12)].
     - "저는 … 한 사람입니다 (I'm someone who…)" 한 문장 (What) 과 그 문장이 직무의 요구에 맞는 까닭을 보여 주는 경력 이야기 하나 (So What) 로 답하고, 소리 내어 연습한다 [[12](#ref-12)].
+    - 예시 (이 글이 지은 것): "I'm Jiho Kim. I'm someone who turns messy data into decisions people can act on. In my last role, I built a demand forecast that cut inventory waste by 12 percent, and that is the kind of problem your job description lists as a must-have."
 - **경험 질문 ("Tell me about a time when…")**: STAR 로 답한다. STAR 는 1974 년 Development Dimensions International (DDI) 이 만든 구조로, 상황 또는 과제 (Situation, Task), 내가 한 일 (Action), 이룬 것과 효과가 있었던 까닭 (Result) 을 예시마다 모두 담는다 [[13](#ref-13)].
     - STAR 의 차례는 꼭지 4.3 의 Problem, Solution, Benefit 과 같다. Situation 과 Task 가 Problem, Action 이 Solution, Result 가 Benefit 에 해당한다. 이 대응은 이 글이 정한 것이다.
     - DDI 는 예시 하나를 2 분에서 3 분으로 말하고, 팀이 한 일이나 "했을 것" 이 아니라 내가 실제로 한 일을 말하라고 한다 [[13](#ref-13)]. 이것이 Table 1 의 Conciseness 이다.
     - Amazon 은 성공한 예와 실패한 예를 함께 준비하고, 배운 것을 말하며, 가능하면 숫자와 지표를 넣으라고 한다 [[14](#ref-14)]. 숫자는 Table 1 의 Concrete Expression 과 Credibility Building 이다.
+    - 예시 (DDI 가 든 상황, 곧 일정이 늦어진 project 에서 팀이 서로 탓하던 상황을 이 글이 영어로 지은 것 [[13](#ref-13)]): "Our product launch was three weeks behind schedule, and the team had started blaming each other (Situation). As project lead, I had to get us back on track (Task). I called a meeting, put the schedule data on the screen, and asked each person to name one blocker and one fix (Action). We dropped two low-value features and launched on the original date (Result)."
 - **예상하지 못한 질문**: Table 1 의 Spontaneous Speaking 으로 답한다.
     - Matt Abrahams 는 AI 도구에 "이 회사, 이 직무의 면접 질문" 을 물어 예상 질문을 뽑고, 답을 외우지 않고 연습하며, 자기 이야기는 Problem, Solution, Benefit 같은 구조로 미리 연습하라고 한다 [[15](#ref-15)].
     - 이 연습은 Table 5 의 Structured Q&A 와 Impromptu Speaking 이다.
+    - 예시 (이 글이 지은 것): 질문 "How would you handle a client who keeps changing the requirements?" 에 "The problem is that every change resets the schedule (Problem). I would agree on a short change log with the client and review it once a week (Solution). That way the client still gets changes, and the team gets a stable plan between reviews (Benefit)."
 - **마지막 질문 ("질문 있습니까?")**: Table 1 의 Active Listening 에서 RASA 의 마지막 단계는 열린 질문으로 묻기 (Ask) 이다 [[4](#ref-4)]. 면접 끝에 물을 열린 질문 두 가지가 소개된다 [[16](#ref-16)].
-    - Abrahams: "제 입장이라면 꼭 물었으면 하는 것 하나는 무엇입니까?"
-    - Andrew Seaman: "제가 말씀드린 것을 보시고, 이 일자리를 얻는 데 걸림돌이 될 만한 것은 무엇입니까?" Seaman 은 이 질문을 면접이 잘 풀린다고 느낄 때 쓴다고 한다.
+    - Abrahams: "If you were in my position, what's the one thing you wish you would have asked?" (제 입장이라면 꼭 물었으면 하는 것 하나는 무엇입니까?)
+    - Andrew Seaman: "Based on what I told you, what is the thing that will keep me from either getting this job, or what is the thing that maybe will trip me up for a promotion?" (제가 말씀드린 것을 보시고, 이 일자리를 얻거나 승진하는 데 걸림돌이 될 만한 것은 무엇입니까?) Seaman 은 이 질문을 면접이 잘 풀린다고 느낄 때 쓴다고 한다.
 
 ## Appendix C. Business Meeting Greetings
 
-업무 회의의 첫 인사는 꼭지 5 의 공식 행사에 해당하므로 이름으로 시작하고, 이어지는 말은 꼭지 4.2 의 What, So What, Now What 이나 아래의 Present, Past, Future 로 짠다. 두 구조의 각 단계를 Table 1 의 기법과 꼭지 4.2 에 대응시킨 것은 이 글이 정한 것이다.
+업무 회의의 첫 인사는 꼭지 5 의 공식 행사에 해당하므로 이름으로 시작하고, 이어지는 말은 꼭지 4.2 의 What, So What, Now What 이나 아래의 Present, Past, Future 로 짠다. 두 구조의 각 단계를 Table 1 의 기법과 꼭지 4.2 에 대응시킨 것은 이 글이 정한 것이다. 예시 가운데 출처의 문장을 그대로 옮긴 것은 출처를 달았고, 나머지는 이 글이 지은 예시이다.
 
 - **What, So What, Now What**: Matt Abrahams 는 꼭지 4.2 의 구조를 첫 인사에 그대로 쓴다 [[17](#ref-17)].
-    - What: 이름과 맡은 역할을 말한다.
+    - What: 이름과 맡은 역할을 말한다. Abrahams 가 든 예는 "Hi, I'm Anika, and I developed an app that simplifies project management for nonprofits." 이다 [[17](#ref-17)].
     - So What: 내가 관심을 두거나 열의를 가진 것을 말한다.
-    - Now What: 상대를 대화로 초대하는 질문을 던진다. Abrahams 의 예는 상대에게 무엇 때문에 이 행사에 왔는지를 묻는 것이다.
+    - Now What: 상대를 대화로 초대하는 질문을 던진다. Abrahams 의 예는 상대에게 무엇 때문에 이 행사에 왔는지를 묻는 것이다. 그 문장은 "I'm curious to know what brings you here." 이고, Abrahams 자신의 인사는 "I'm excited to know what motivates you." 로 끝난다 [[17](#ref-17)].
     - 꼭지 4.2 의 Now What 은 다음 행동을 말하지만, 첫 인사의 Now What 은 상대의 말을 듣는 질문이다. 그래서 첫 인사는 Table 1 의 Active Listening 으로 이어진다.
     - Abrahams 는 다른 나라 사람들과 만날 때는 그 문화의 관례에 맞춰 인사를 바꾸라고 한다 [[17](#ref-17)].
+    - 회의 예시 (이 글이 지은 것): "Hi, I'm Jiho Kim, and I lead the data team that builds our monthly sales forecast (What). I'm especially interested in how we can cut the reporting cycle from two weeks to one (So What). What are you hoping to get out of today's meeting? (Now What)"
 - **Present, Past, Future**: Andrea Wojnicki 는 첫 인사를 현재, 과거, 미래의 차례로 하라고 하며, 이 차례는 연대순이 아니라고 한다 [[18](#ref-18)].
     - Present: 이름과 지금 하는 일을 말한다. 듣는 사람이 지금 알아야 할 것을 먼저 말하는 Table 1 의 Audience-first Communication 과 Conclusion First 이다.
-    - Past: 지금 하는 일과 관련된 경력 몇 가지로 신뢰를 얻는다. Table 1 의 Credibility Building 이다.
+    - Past: 지금 하는 일과 관련된 경력 몇 가지로 신뢰를 얻는다. Table 1 의 Credibility Building 이다. Wojnicki 가 든 예는 "Before I started Talk About Talk, I earned my doctorate from Harvard Business School" 이다 [[19](#ref-19)].
     - Future: 앞으로 할 일에 대한 기대를 말한다. 꼭지 4.2 의 Now What 에 해당한다.
+    - 회의 예시 (이 글이 지은 것): "I'm Jiho Kim, and I lead the data team here (Present). Before this, I spent five years building forecasting models for retail clients (Past). I'm looking forward to working with you on next quarter's pricing project (Future)."
 - **준비**: 두 구조 모두 Table 5 의 Audience Adaptation 처럼 회의 참석자에 맞춰 So What 과 Past 의 내용을 바꾸어 연습한다. 이 연습법은 이 글이 정한 것이다.
