@@ -249,7 +249,7 @@ Table 6 의 대응은 이 글이 정한 것이며, 질문마다의 방법은 아
 
 ## Appendix C. Business Meeting Greetings
 
-업무 회의의 첫 인사는 꼭지 5 의 공식 행사에 해당하므로 이름으로 시작하고, 이어지는 말은 꼭지 4.2 의 What, So What, Now What 이나 아래의 Present, Past, Future 로 짠다.
+업무 회의의 첫 인사는 꼭지 5 의 공식 행사에 해당하므로 이름으로 시작하고, 이어지는 말은 꼭지 4.2 의 What, So What, Now What 이나 아래의 Present, Past, Future 로 짠다. 두 구조의 각 단계를 Table 1 의 기법과 꼭지 4.2 에 대응시킨 것은 이 글이 정한 것이다.
 
 - **What, So What, Now What**: Matt Abrahams 는 꼭지 4.2 의 구조를 첫 인사에 그대로 쓴다 [[17](#ref-17)].
     - What: 이름과 맡은 역할을 말한다.
