@@ -1,5 +1,5 @@
 # Articulation Skill
-Version 5 | Created: 2026-12-05 | Updated: 2026-12-06 00:24 CST
+Version 6 | Created: 2026-12-05 | Updated: 2026-12-06 00:46 CST
 
 - [1. Introduction](#1-introduction)
 - [2. Key Takeaways](#2-key-takeaways)
@@ -14,7 +14,9 @@ Version 5 | Created: 2026-12-05 | Updated: 2026-12-06 00:24 CST
 - [6. Practice](#6-practice)
 - [Appendix A. Terminology](#appendix-a-terminology)
 - [Appendix B. Interview Methods](#appendix-b-interview-methods)
-- [Appendix C. Business Meeting Greetings](#appendix-c-business-meeting-greetings)
+- [Appendix C. First Greetings](#appendix-c-first-greetings)
+    - [C.1 Business Meeting Greetings](#c1-business-meeting-greetings)
+    - [C.2 Casual Greetings](#c2-casual-greetings)
 
 ## 1. Introduction
 
@@ -142,7 +144,7 @@ Table 4. SUCCESs
 - **가치 먼저**: Rhode Island 소기업 개발 센터 (Rhode Island Small Business Development Center) 는 elevator pitch 를 직함이나 이름이 아니라 누구를 돕는지로 시작하라고 한다. 직함은 듣는 사람이 기억할 것을 주지 않기 때문이다 [[10](#ref-10)].
 - **이름 먼저**: Grand Valley State University 의 Speech Lab 은 elevator pitch 를 이름과 전공 분야로 시작하라고 한다 [[11](#ref-11)].
 
-이 글은 두 조언을 상황으로 나눈다. 상대가 처음 만나 나를 기억할 이유가 필요한 networking 과 영업에서는 가치를 먼저 말하고, 이름을 먼저 밝히는 것이 관례인 면접과 학회 같은 공식 행사에서는 이름을 먼저 말한다. 어느 쪽이든 이름 다음 문장은 What, So What, Now What 으로 이어 갈 수 있다 [[2](#ref-2)]. 면접의 자기소개는 [Appendix B](#appendix-b-interview-methods) 에, 업무 회의의 첫 인사는 [Appendix C](#appendix-c-business-meeting-greetings) 에 있다.
+이 글은 두 조언을 상황으로 나눈다. 상대가 처음 만나 나를 기억할 이유가 필요한 networking 과 영업에서는 가치를 먼저 말하고, 이름을 먼저 밝히는 것이 관례인 면접과 학회 같은 공식 행사에서는 이름을 먼저 말한다. 어느 쪽이든 이름 다음 문장은 What, So What, Now What 으로 이어 갈 수 있다 [[2](#ref-2)]. 면접의 자기소개는 [Appendix B](#appendix-b-interview-methods) 에, 업무 회의와 networking 의 첫 인사는 [Appendix C](#appendix-c-first-greetings) 에 있다.
 
 ## 6. Practice
 
@@ -202,7 +204,9 @@ Table 5. Daily training
 <a id="ref-18"></a>
 [18] Wojnicki, A. [Nail Your Self-Introduction With These 3 Tips](https://www.inc.com/andrea-wojnicki/nail-your-self-introduction-with-these-3-tips.html). *Inc.*<br>
 <a id="ref-19"></a>
-[19] Wojnicki, A. [Do You Dread the Self-Introduction?](https://www.talkabouttalk.com/do-you-dread-the-self-introduction/). Talk About Talk.
+[19] Wojnicki, A. [Do You Dread the Self-Introduction?](https://www.talkabouttalk.com/do-you-dread-the-self-introduction/). Talk About Talk.<br>
+<a id="ref-20"></a>
+[20] Abrahams, M. (2023, November 21). [Don't Sweat the Small Stuff: How to Excel at Small Talk and Even Enjoy It](https://www.gsb.stanford.edu/insights/dont-sweat-small-stuff-how-excel-small-talk-even-enjoy-it). *Think Fast, Talk Smart*, Stanford Graduate School of Business.
 
 ---
 
@@ -215,6 +219,7 @@ Table 5. Daily training
 - **prosody**: 말의 높낮이와 리듬으로 뜻을 싣는 억양.
 - **register**: 목소리를 내는 음역.
 - **SCQA**: Situation, Complication, Question, Answer 의 머리글자. Pyramid Principle 의 도입부 순서.
+- **small talk**: 처음 만난 사람과 날씨, 행사, 일 같은 가벼운 주제로 나누는 짧은 대화.
 - **STAR**: Situation (또는 Task), Action, Result 의 머리글자. 경험 질문에 답하는 구조.
 - **throughline**: 강연 전체를 처음부터 끝까지 꿰는 하나의 핵심 생각.
 - **timbre**: 목소리가 듣는 사람에게 주는 느낌, 곧 음색.
@@ -252,7 +257,11 @@ Table 6 의 대응은 이 글이 정한 것이며, 질문마다의 방법은 아
     - Abrahams: "If you were in my position, what's the one thing you wish you would have asked?" (제 입장이라면 꼭 물었으면 하는 것 하나는 무엇입니까?)
     - Andrew Seaman: "Based on what I told you, what is the thing that will keep me from either getting this job, or what is the thing that maybe will trip me up for a promotion?" (제가 말씀드린 것을 보시고, 이 일자리를 얻거나 승진하는 데 걸림돌이 될 만한 것은 무엇입니까?) Seaman 은 이 질문을 면접이 잘 풀린다고 느낄 때 쓴다고 한다.
 
-## Appendix C. Business Meeting Greetings
+## Appendix C. First Greetings
+
+첫 인사는 꼭지 5 의 두 상황에 따라 순서가 다르다. 업무 회의는 공식 행사이므로 이름을 먼저 말하고, networking 행사나 회식의 가벼운 대화는 networking 이므로 가치를 먼저 말한다.
+
+### C.1 Business Meeting Greetings
 
 업무 회의의 첫 인사는 꼭지 5 의 공식 행사에 해당하므로 이름으로 시작하고, 이어지는 말은 꼭지 4.2 의 What, So What, Now What 이나 아래의 Present, Past, Future 로 짠다. 두 구조의 각 단계를 Table 1 의 기법과 꼭지 4.2 에 대응시킨 것은 이 글이 정한 것이다. 예시 가운데 출처의 문장을 그대로 옮긴 것은 출처를 달았고, 나머지는 이 글이 지은 예시이다.
 
@@ -272,3 +281,15 @@ Table 6 의 대응은 이 글이 정한 것이며, 질문마다의 방법은 아
     - 회의 예시 (이 글이 지은 것): "I'm Jiho Kim, and I lead the data team that sends you the weekly sales forecast (Present). Before this, I built forecasting models that cut pricing errors by 15 percent for retail clients (Past). On next quarter's pricing project, I want to give you a forecast you can use on the first day of the quarter (Future)."
     - 예시에 든 Table 2 의 원칙: Value First 는 Present 의 "sends you" 와 Future 의 "give you", Be Specific 은 "15 percent" 와 "first day of the quarter", Speak with Purpose 는 Past 의 경력으로 얻는 신뢰이다.
 - **준비**: 두 구조 모두 Table 5 의 Audience Adaptation 처럼 회의 참석자에 맞춰 So What 과 Past 의 내용을 바꾸어 연습한다. 이 연습법은 이 글이 정한 것이다.
+
+### C.2 Casual Greetings
+
+Networking 행사, 회식, 행사장 복도에서 처음 만난 사람과 나누는 가벼운 대화 (small talk) 의 첫 인사는 꼭지 5 의 networking 에 해당하므로 가치를 먼저 말한다. 아래 순서와 Table 2 의 원칙에 대응시킨 것은 이 글이 정한 것이며, 예시 항목의 대화는 이 글이 지은 것이다.
+
+- **가치 먼저**: Elevator pitch 는 직함이나 이름이 아니라 누구를 돕는지로 시작한다 [[10](#ref-10)]. Table 2 의 Value First 이다.
+    - 이름은 가치를 말한 다음 문장에서 밝힌다. 상대가 관심을 보인 뒤에 들은 이름이 기억에 남는다는 판단은 이 글의 것이다.
+- **눈길을 끄는 한 가지**: Abrahams 는 좋은 자기소개에 이름과 역할에 더해 나를 남과 구별하는 한 가지 사실을 넣고, 이 소개로 상대가 다음 말을 잇게 하라고 한다 [[17](#ref-17)]. Table 2 의 Be Specific 과 Speak with Purpose 이다.
+- **질문으로 넘기기**: 첫 인사는 상대에게 묻는 질문으로 끝낸다. Abrahams 의 문장은 "I'm curious to know what brings you here." 이다 [[17](#ref-17)].
+- **"Tell me more"**: 상대가 답한 뒤 할 말이 떠오르지 않으면 "tell me more" 로 상대가 더 말하게 한다. Abrahams 는 이 말을 장모에게서 배웠다고 한다 [[20](#ref-20)]. Table 1 의 Active Listening 이다.
+- **예시**: "I help small retailers set prices with data, so they stop guessing on discounts (Value). I'm Jiho Kim, by the way (Name). What brings you here tonight? (Question)" 상대가 "I just moved into retail pricing" 라고 답하면 "Oh, tell me more." 로 잇는다.
+    - 예시에 든 Table 2 의 원칙: Value First 는 첫 문장의 "so they stop guessing on discounts", Audience First 와 Speak with Purpose 는 끝의 질문과 "tell me more", Say Less 는 세 문장이다.
