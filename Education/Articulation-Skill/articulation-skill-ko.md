@@ -1,5 +1,5 @@
 # Articulation Skill
-Version 4 | Created: 2026-12-05 | Updated: 2026-12-06 00:20 CST
+Version 5 | Created: 2026-12-05 | Updated: 2026-12-06 00:24 CST
 
 - [1. Introduction](#1-introduction)
 - [2. Key Takeaways](#2-key-takeaways)
@@ -259,13 +259,16 @@ Table 6 의 대응은 이 글이 정한 것이며, 질문마다의 방법은 아
 - **What, So What, Now What**: Matt Abrahams 는 꼭지 4.2 의 구조를 첫 인사에 그대로 쓴다 [[17](#ref-17)].
     - What: 이름과 맡은 역할을 말한다. Abrahams 가 든 예는 "Hi, I'm Anika, and I developed an app that simplifies project management for nonprofits." 이다 [[17](#ref-17)].
     - So What: 내가 관심을 두거나 열의를 가진 것을 말한다.
+    - 업무 회의에서는 So What 에 내 관심 대신 듣는 사람이 얻을 것을 말한다. Table 2 의 Value First 를 따른 것이며, 이 적용은 이 글이 정한 것이다.
     - Now What: 상대를 대화로 초대하는 질문을 던진다. Abrahams 의 예는 상대에게 무엇 때문에 이 행사에 왔는지를 묻는 것이다. 그 문장은 "I'm curious to know what brings you here." 이고, Abrahams 자신의 인사는 "I'm excited to know what motivates you." 로 끝난다 [[17](#ref-17)].
     - 꼭지 4.2 의 Now What 은 다음 행동을 말하지만, 첫 인사의 Now What 은 상대의 말을 듣는 질문이다. 그래서 첫 인사는 Table 1 의 Active Listening 으로 이어진다.
     - Abrahams 는 다른 나라 사람들과 만날 때는 그 문화의 관례에 맞춰 인사를 바꾸라고 한다 [[17](#ref-17)].
-    - 회의 예시 (이 글이 지은 것): "Hi, I'm Jiho Kim, and I lead the data team that builds our monthly sales forecast (What). I'm especially interested in how we can cut the reporting cycle from two weeks to one (So What). What are you hoping to get out of today's meeting? (Now What)"
+    - 회의 예시 (이 글이 지은 것): "Hi, I'm Jiho Kim from the data team (What). I'm here to get you the monthly sales numbers one week earlier, so you can set prices before the month closes (So What). Which report slows you down the most? (Now What)"
+    - 예시에 든 Table 2 의 원칙: Value First 는 So What 의 "so you can set prices", Be Specific 은 "one week earlier", Say Less 는 핵심 메시지 하나, Speak with Purpose 는 Now What 의 질문이다.
 - **Present, Past, Future**: Andrea Wojnicki 는 첫 인사를 현재, 과거, 미래의 차례로 하라고 하며, 이 차례는 연대순이 아니라고 한다 [[18](#ref-18)].
-    - Present: 이름과 지금 하는 일을 말한다. 듣는 사람이 지금 알아야 할 것을 먼저 말하는 Table 1 의 Audience-first Communication 과 Conclusion First 이다.
+    - Present: 이름과 지금 하는 일을 말한다. 듣는 사람이 지금 알아야 할 것을 먼저 말하는 Table 1 의 Audience-first Communication 과 Conclusion First 이다. 업무 회의에서는 지금 하는 일을 듣는 사람이 얻을 것으로 말한다. Table 2 의 Value First 를 따른 것이며, 이 적용은 이 글이 정한 것이다.
     - Past: 지금 하는 일과 관련된 경력 몇 가지로 신뢰를 얻는다. Table 1 의 Credibility Building 이다. Wojnicki 가 든 예는 "Before I started Talk About Talk, I earned my doctorate from Harvard Business School" 이다 [[19](#ref-19)].
     - Future: 앞으로 할 일에 대한 기대를 말한다. 꼭지 4.2 의 Now What 에 해당한다.
-    - 회의 예시 (이 글이 지은 것): "I'm Jiho Kim, and I lead the data team here (Present). Before this, I spent five years building forecasting models for retail clients (Past). I'm looking forward to working with you on next quarter's pricing project (Future)."
+    - 회의 예시 (이 글이 지은 것): "I'm Jiho Kim, and I lead the data team that sends you the weekly sales forecast (Present). Before this, I built forecasting models that cut pricing errors by 15 percent for retail clients (Past). On next quarter's pricing project, I want to give you a forecast you can use on the first day of the quarter (Future)."
+    - 예시에 든 Table 2 의 원칙: Value First 는 Present 의 "sends you" 와 Future 의 "give you", Be Specific 은 "15 percent" 와 "first day of the quarter", Speak with Purpose 는 Past 의 경력으로 얻는 신뢰이다.
 - **준비**: 두 구조 모두 Table 5 의 Audience Adaptation 처럼 회의 참석자에 맞춰 So What 과 Past 의 내용을 바꾸어 연습한다. 이 연습법은 이 글이 정한 것이다.
